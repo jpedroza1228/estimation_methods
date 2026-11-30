@@ -90,6 +90,7 @@ reports/
 *.quarto_ipynb_2
 *.quarto_ipynb_3
 *.joblib
+*.DS_Store
 
 # Ignore Stan Cache
 dino_dina_model

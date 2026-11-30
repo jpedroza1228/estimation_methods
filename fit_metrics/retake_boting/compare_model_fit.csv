@@ -1,0 +1,9 @@
+,design,model,prior,num_attr,rmse
+1,no_testlet,DINA,uniform,5attr,0.3935
+2,no_testlet,DINO,uniform,5attr,0.3941
+0,no_testlet,DINA,informative,5attr,0.4175
+4,no_testlet,DINO,informative,5attr,0.4206
+3,no_testlet,RDINA,informative,5attr,0.4892
+6,no_testlet,RDINA,uniform,5attr,0.4895
+7,no_testlet,RDINO,informative,5attr,0.4968
+5,no_testlet,RDINO,uniform,5attr,0.4972

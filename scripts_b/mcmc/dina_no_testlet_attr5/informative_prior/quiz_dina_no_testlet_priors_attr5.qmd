@@ -1,6 +1,6 @@
 ---
 title: "DCM Assessment Report"
-subtitle: "STAT 134 Su26 - Quiz 5"
+subtitle: "STAT 134 Su26 - Quiz 5 Retake"
 jupyter:
   kernelspec:
     display_name: .venv (3.14.7)
@@ -62,8 +62,8 @@ pd.set_option('display.max_columns', None)
 matplotlib.rcParams.update({'savefig.bbox': 'tight'})
 pn.theme_set(pn.theme_classic())
 
-data_directory = 'data/stat_134_2025_quiz5.csv'
-q_directory = 'q_matrix/quiz5_q_5attr.csv'
+data_directory = 'data/stat_134_2025_quiz5retake.csv'
+q_directory = 'q_matrix/retake5_q_5attr.csv'
 stan_model_directory = 'stan_models/retake/no_testlet/slightly_informative_priors/retake_dina_model.stan'
 stan_prior_directory = 'stan_models/retake/no_testlet/slightly_informative_priors/retake_dina_prior.stan'
 
@@ -92,16 +92,16 @@ print(q.head())
 ```
 
 ```{python}
-# removing final question because all scored 1 (typo in quiz)
-df = df.drop(columns = 'item35')
-df.head()
+# # removing final question because all scored 1 (typo in quiz)
+# df = df.drop(columns = 'item35')
+# df.head()
 ```
 
 ```{python}
-# dropping the final skill because only used once and no variation
-# q = q.drop(columns = 'total_variance')
-q = q.loc[q['item'] != 'item35']
-q.head()
+# # dropping the final skill because only used once and no variation
+# # q = q.drop(columns = 'total_variance')
+# q = q.loc[q['item'] != 'item35']
+# q.head()
 ```
 
 ## Attribute Profile Matrix
