@@ -87,6 +87,8 @@ reports/
 .quarto/
 *.quarto_ipynb
 *.quarto_ipynb_1
+*.quarto_ipynb_2
+*.quarto_ipynb_3
 *.joblib
 
 # Ignore Stan Cache
